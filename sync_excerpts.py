@@ -15,6 +15,7 @@ OWNER = "PandaAkiraNakai"
 # Repos a sincronizar: nombre del repo tal como aparece en GitHub
 REPOS = [
     "PandaControl",
+    "pandacolmena",
     "Cerebro-Virtual-Ciberseguridad",
     "mem-cli",
     "dotfiles",
